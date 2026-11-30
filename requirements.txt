@@ -1,5 +1,6 @@
-streamlit
+streamlit>=1.40
 pandas
 numpy
 joblib
+scipy
 scikit-learn==1.9.1
